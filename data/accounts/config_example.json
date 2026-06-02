@@ -1,0 +1,21 @@
+{
+  "_README": "PLANTILLA DE CONFIGURACION. Copia este archivo a 'config.json' (en este mismo directorio) y completa tus cuentas MT5 reales. IMPORTANTE: config.json esta en .gitignore y NUNCA debe subirse a un repositorio. Campos por cuenta -> nombre: etiqueta descriptiva para la UI (ej: 'FTMO_100K'). mt5.mt5_path: ruta COMPLETA al terminal64.exe; en Windows usar dobles barras invertidas (C:\\Program Files\\...\\terminal64.exe). mt5.server: nombre EXACTO del servidor del broker, case-sensitive (lo ves en MT5 > Herramientas > Opciones > Servidor). mt5.login: numero de cuenta MT5 (entero, sin comillas). mt5.password: contrasena MT5 (texto); se recomienda usar una contrasena de SOLO LECTURA si el broker lo permite. Puedes definir tantas cuentas como quieras (cuenta1, cuenta2, ...); cada Guardian monitorea UNA cuenta por proceso.",
+  "cuenta1": {
+    "nombre": "FTMO_100K",
+    "mt5": {
+      "mt5_path": "C:\\Program Files\\FTMO MetaTrader 5\\terminal64.exe",
+      "server": "FTMO-ServerX",
+      "login": 10000001,
+      "password": "TU_PASSWORD_AQUI"
+    }
+  },
+  "cuenta2": {
+    "nombre": "Broker_Demo",
+    "mt5": {
+      "mt5_path": "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+      "server": "Broker-Demo",
+      "login": 20000002,
+      "password": "TU_PASSWORD_AQUI"
+    }
+  }
+}

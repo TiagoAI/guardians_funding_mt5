@@ -1,0 +1,5 @@
+# Guardian VPS Package - dependencias
+# MetaTrader5: API oficial de MetaTrader 5 (solo Windows). Requerida.
+MetaTrader5>=5.0.45
+# cryptography: cifrado opcional de credenciales (utils/security.py).
+cryptography>=41.0.0

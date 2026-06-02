@@ -1,0 +1,64 @@
+# Guardian VPS Package - .gitignore
+# ===================================
+
+# ─── SECRETOS / CREDENCIALES (NUNCA subir) ───────────────────────────────
+# Configuracion real de cuentas MT5 (logins + passwords en texto plano).
+# Usar config_example.json como plantilla; copiarlo a config.json localmente.
+data/accounts/config.json
+# Clave de cifrado Fernet (utils/security.py)
+data/.credential_key
+*.key
+
+# ─── ESTADO EN TIEMPO DE EJECUCION (se regenera solo) ────────────────────
+data/guardians/account_states.json
+data/guardians/states/
+data/guardians/*_state.json
+
+# ─── LOGS ────────────────────────────────────────────────────────────────
+*.log
+data/guardians/logs/
+data/logs/
+
+# ─── Python ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# ─── Entornos virtuales ──────────────────────────────────────────────────
+venv/
+env/
+ENV/
+.venv
+
+# ─── Herramientas / tests ────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ipynb_checkpoints
+
+# ─── Claude Code (config local) ──────────────────────────────────────────
+.claude/settings.local.json
+
+# ─── IDE / Editores ──────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── OS ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Mantener visibles las plantillas (excepciones) ──────────────────────
+!data/accounts/config_example.json
+!.gitkeep

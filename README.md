@@ -34,8 +34,8 @@ Pensado especialmente como red de seguridad externa para cuentas de *prop firms*
 ## 📦 Instalación
 
 ```bash
-git clone <URL-del-repo> guardian_vps_package
-cd guardian_vps_package
+git clone https://github.com/TiagoAI/guardians_funding_mt5.git
+cd guardians_funding_mt5
 pip install -r requirements.txt
 ```
 
